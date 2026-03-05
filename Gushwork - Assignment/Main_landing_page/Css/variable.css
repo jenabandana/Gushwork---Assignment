@@ -1,0 +1,15 @@
+:root {
+  --primary: #1F3C88;
+  --dark: #0F172A;
+  --gray: #64748B;
+  --light-bg: #F8FAFC;
+
+  --max-width: 1200px;
+
+  --space-xl: 80px;
+  --space-lg: 60px;
+  --space-md: 40px;
+  --space-sm: 20px;
+
+  --radius: 8px;
+}
